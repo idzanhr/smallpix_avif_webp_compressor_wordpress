@@ -1,0 +1,24 @@
+.sicm-tagline{margin:.25em 0 1em;color:#50575e}
+.sicm-wrap .form-table label{line-height:2}
+.sicm-inline{margin-left:1em}
+.sicm-block{display:block}
+.sicm-warn{color:#996800}
+.sicm-yes{color:#008a20;font-weight:600}
+.sicm-no{color:#d63638}
+.sicm-muted{color:#787c82}
+.sicm-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0;max-width:900px}
+.sicm-card{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:14px 16px}
+.sicm-card span{display:block;color:#50575e;font-size:12px}
+.sicm-card strong{display:block;font-size:20px;margin-top:4px}
+.sicm-bulk{max-width:900px}
+.sicm-progress{height:14px;background:#f0f0f1;border-radius:7px;overflow:hidden;border:1px solid #dcdcde}
+.sicm-bar{height:100%;background:#2271b1;transition:width .3s}
+.sicm-danger{color:#b32d2e!important;border-color:#b32d2e!important;float:right}
+.sicm-log{max-height:320px;overflow:auto;background:#fff;border:1px solid #dcdcde;padding:8px 8px 8px 32px;font-family:monospace;font-size:12px}
+.sicm-log:empty{display:none}
+.sicm-log .fail{color:#d63638}
+.sicm-code{background:#1d2327;color:#f0f0f1;padding:12px;overflow:auto;max-width:900px;white-space:pre}
+.sicm-caps{max-width:500px}
+.column-sicm{width:170px}
+.sicm-status-box .button{margin-top:4px}
+.sicm-status-box.is-busy{opacity:.6}

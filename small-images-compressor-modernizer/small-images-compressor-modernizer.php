@@ -1,0 +1,45 @@
+<?php
+/**
+ * Plugin Name:       Small Images Compressor and Modernizer
+ * Description:       Free, local image compression plus WebP and AVIF generation and delivery. No API key, no account, no subscription, no external servers: everything runs on your own server with Imagick or GD.
+ * Version:           1.0.0
+ * Requires at least: 6.0
+ * Tested up to:      7.3
+ * Requires PHP:      7.4
+ * Author:            Small Images Compressor and Modernizer contributors
+ * License:           GPL-3.0-or-later
+ * License URI:       https://www.gnu.org/licenses/gpl-3.0.html
+ * Text Domain:       small-images-compressor-modernizer
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+if ( defined( 'SICM_VERSION' ) ) {
+	return; // Another copy is already loaded.
+}
+
+define( 'SICM_VERSION', '1.0.0' );
+define( 'SICM_FILE', __FILE__ );
+define( 'SICM_DIR', plugin_dir_path( __FILE__ ) );
+define( 'SICM_URL', plugin_dir_url( __FILE__ ) );
+
+require_once SICM_DIR . 'includes/class-sicm-settings.php';
+require_once SICM_DIR . 'includes/class-sicm-engine.php';
+require_once SICM_DIR . 'includes/class-sicm-optimizer.php';
+require_once SICM_DIR . 'includes/class-sicm-frontend.php';
+
+SICM_Optimizer::init();
+SICM_Frontend::init();
+
+if ( is_admin() ) {
+	require_once SICM_DIR . 'includes/class-sicm-admin.php';
+	SICM_Admin::init();
+}
+
+if ( defined( 'WP_CLI' ) && WP_CLI ) {
+	require_once SICM_DIR . 'includes/class-sicm-cli.php';
+	WP_CLI::add_command( 'sicm', 'SICM_CLI' );
+}
+
+register_activation_hook( __FILE__, array( 'SICM_Settings', 'activate' ) );
+register_deactivation_hook( __FILE__, array( 'SICM_Settings', 'deactivate' ) );
