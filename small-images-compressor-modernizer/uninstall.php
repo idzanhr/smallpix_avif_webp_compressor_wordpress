@@ -5,6 +5,9 @@
  * if you want your untouched originals back).
  *
  * @package SICM
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 Small Images Compressor and Modernizer contributors
  */
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;

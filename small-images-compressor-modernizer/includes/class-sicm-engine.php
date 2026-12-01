@@ -3,6 +3,9 @@
  * Local image encoder: Imagick first, GD as fallback. No remote services.
  *
  * @package SICM
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 Small Images Compressor and Modernizer contributors
  */
 
 defined( 'ABSPATH' ) || exit;

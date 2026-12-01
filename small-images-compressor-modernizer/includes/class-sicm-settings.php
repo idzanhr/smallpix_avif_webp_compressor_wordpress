@@ -3,6 +3,9 @@
  * Settings storage and lifecycle.
  *
  * @package SICM
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 Small Images Compressor and Modernizer contributors
  */
 
 defined( 'ABSPATH' ) || exit;
