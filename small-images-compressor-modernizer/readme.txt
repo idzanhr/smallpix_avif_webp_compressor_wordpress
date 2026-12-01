@@ -38,6 +38,11 @@ Next to the originals: `photo.jpg.webp`, `photo.jpg.avif`. Backups go to `wp-con
 = How do I undo everything? =
 Media → Image Modernizer → Bulk optimize → Restore everything (or `wp sicm restore --all`).
 
+== Credits ==
+
+Author: Marko Idžan – https://idzan.hr
+Contributor: Claude (Anthropic) – AI coding assistant
+
 == License ==
 
 Small Images Compressor and Modernizer is free software released under the GNU General Public License v3.0 or later (GPL-3.0-or-later). The full text is in the LICENSE file shipped with the plugin and at https://www.gnu.org/licenses/gpl-3.0.html.

@@ -7,7 +7,7 @@
  * @package SICM
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
- * Copyright (C) 2026 Small Images Compressor and Modernizer contributors
+ * Copyright (C) 2026 Marko Idžan (https://idzan.hr), with contributions from Claude (Anthropic)
  */
 
 defined( 'WP_UNINSTALL_PLUGIN' ) || exit;
